@@ -11,7 +11,7 @@ Merhaba, ben Adnan Salih. Meslek lisesinde bilişim öğrencisiyim, alanım yaz�
 
 ## Şu an üzerinde çalıştığım oyun
 
-### [Döner Zinciri](https://github.com/Salih123434/doner-zinciri-tanitim)
+### [Döner Zinciri](https://github.com/adnansalihzengi/doner-zinciri-tanitim)
 
 Tek dükkânla başlayıp 12 semte yayılan bir dönerci işletme oyunu. Unity 6 ve C# ile geliştiriyorum, hedefim App Store ve ardından Google Play.
 
