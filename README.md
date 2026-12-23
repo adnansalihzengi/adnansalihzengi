@@ -80,3 +80,9 @@ Anime tarzında, özgün karakterli bir arena dövüş oyunu. Şu an 7 oynanabil
 | **Yapay zekâ** | Yapay zekâ destekli geliştirme |
 
 Bu dillerin ve araçların hepsini öğrenmeye devam ediyorum.
+
+## İletişim
+
+Oyunlarım ve projelerim için bana Discord'dan yazabilirsin: `zenx41`
+
+*You can reach me on Discord about my games and projects.*
