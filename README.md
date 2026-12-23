@@ -21,11 +21,36 @@ Tek dükkânla başlayıp 12 semte yayılan bir dönerci işletme oyunu. Unity 6
 
 ## Roblox oyunlarım
 
-| [Menzil Avcıları](https://www.roblox.com/games/120164151732747) | [LAST OUTPOST: ZOMBIE SIEGE](https://www.roblox.com/games/124077673624385) |
+### [Menzil Avcıları](https://www.roblox.com/games/120164151732747)
+
+Dürbünle canlı yakalama oyunu. 16 biyom, ahırda çevrimdışı kazanç, biyom kralları ve yeniden doğma sistemi var.
+
+*Creature-catching simulator with 16 biomes and offline earnings.*
+
+| Kapak | Oynanış |
 | --- | --- |
-| [![Menzil Avcıları oyun görseli](menzil-avcilari.png)](https://www.roblox.com/games/120164151732747) | [![Last Outpost oyun görseli](last-outpost.png)](https://www.roblox.com/games/124077673624385) |
-| Dürbünle canlı yakalama oyunu. 16 biyom, ahırda çevrimdışı kazanç, biyom kralları ve yeniden doğma sistemi var. | Takım hâlinde üssü zombi dalgalarına karşı savunma oyunu. Barikat, taret, Tesla bobini, silah geliştirme ve boss'lar var. |
-| *Creature-catching simulator with 16 biomes and offline earnings.* | *Co-op base defense against zombie waves and bosses.* |
+| [![Menzil Avcıları oyun görseli](menzil-avcilari.png)](https://www.roblox.com/games/120164151732747) | ![Menzil Avcıları oynanış videosundan sahneler](roblox/menzil-oynanis.gif) |
+
+<details>
+<summary>Oyundan ekran görüntüleri</summary>
+
+| Atış alanı | Çöl |
+| --- | --- |
+| ![Menzil Avcıları atış alanı](roblox/menzil-oyun.jpg) | ![Menzil Avcıları çöl biyomu](roblox/menzil-col.jpg) |
+| **Gökyüzü Adaları** | **Uzay Boşluğu** |
+| ![Menzil Avcıları Gökyüzü Adaları biyomu](roblox/menzil-gokyuzu.jpg) | ![Menzil Avcıları Uzay Boşluğu biyomu](roblox/menzil-uzay.jpg) |
+
+</details>
+
+### [LAST OUTPOST: ZOMBIE SIEGE](https://www.roblox.com/games/124077673624385)
+
+Takım hâlinde üssü zombi dalgalarına karşı savunma oyunu. Barikat, taret, Tesla bobini, silah geliştirme ve boss'lar var.
+
+*Co-op base defense against zombie waves and bosses.*
+
+| Kapak | Silah geliştirme | Üs |
+| --- | --- | --- |
+| [![Last Outpost oyun görseli](last-outpost.png)](https://www.roblox.com/games/124077673624385) | ![Last Outpost silah geliştirme ekranı](roblox/outpost-dukkan.jpg) | ![Last Outpost üssünün yukarıdan görünümü](roblox/outpost-us.jpg) |
 
 ### AnimeRift (geliştirme aşamasında)
 
