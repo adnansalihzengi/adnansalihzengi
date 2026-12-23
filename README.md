@@ -52,6 +52,8 @@ Takım hâlinde üssü zombi dalgalarına karşı savunma oyunu. Barikat, taret,
 
 *Co-op base defense against zombie waves and bosses.*
 
+[Görseller ve oyunun özellikleri](https://github.com/adnansalihzengi/last-outpost-tanitim)
+
 | Kapak | Silah geliştirme | Üs |
 | --- | --- | --- |
 | [![Last Outpost oyun görseli](last-outpost.png)](https://www.roblox.com/games/124077673624385) | ![Last Outpost silah geliştirme ekranı](roblox/outpost-dukkan.jpg) | ![Last Outpost üssünün yukarıdan görünümü](roblox/outpost-us.jpg) |
