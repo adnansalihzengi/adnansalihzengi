@@ -27,6 +27,16 @@ Tek dükkânla başlayıp 12 semte yayılan bir dönerci işletme oyunu. Unity 6
 | Dürbünle canlı yakalama oyunu. 16 biyom, ahırda çevrimdışı kazanç, biyom kralları ve yeniden doğma sistemi var. | Takım hâlinde üssü zombi dalgalarına karşı savunma oyunu. Barikat, taret, Tesla bobini, silah geliştirme ve boss'lar var. |
 | *Creature-catching simulator with 16 biomes and offline earnings.* | *Co-op base defense against zombie waves and bosses.* |
 
+### AnimeRift (geliştirme aşamasında)
+
+Anime tarzında, özgün karakterli bir arena dövüş oyunu. Şu an 7 oynanabilir savaşçı, kırılabilir çevre ve şehrin altında bir yeraltı pazarı var. Henüz yayında değil.
+
+*An anime-style arena fighting game with original characters. In development, not released yet.*
+
+| Şehir | Yeraltı pazarı |
+| --- | --- |
+| ![AnimeRift şehir haritası](anime-rift-sehir.jpg) | ![AnimeRift yeraltı pazarı](anime-rift-yeralti.jpg) |
+
 ## Neler kullanıyorum
 
 | Alan | Araçlar |
