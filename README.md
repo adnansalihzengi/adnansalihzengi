@@ -15,6 +15,8 @@ Merhaba, ben Adnan Salih. Meslek lisesinde bilişim öğrencisiyim, alanım yaz�
 
 Tek dükkânla başlayıp 12 semte yayılan bir dönerci işletme oyunu. Unity 6 ve C# ile geliştiriyorum, hedefim App Store ve ardından Google Play.
 
+![Döner Zinciri oynanışından sahneler](doner-oynanis.gif)
+
 | Dükkân | Harita |
 | --- | --- |
 | ![Döner Zinciri dükkân ekranı](dukkan.png) | ![Döner Zinciri harita ekranı](harita.png) |
