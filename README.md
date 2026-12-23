@@ -13,7 +13,7 @@ Merhaba, ben Adnan Salih. Meslek lisesinde bilişim öğrencisiyim, alanım yaz�
 
 ### [Döner Zinciri](https://github.com/adnansalihzengi/doner-zinciri-tanitim)
 
-Tek dükkânla başlayıp 12 semte yayılan bir dönerci işletme oyunu. Unity 6 ve C# ile geliştiriyorum, hedefim App Store ve ardından Google Play.
+Tek dükkânla başlayıp İstanbul’un 12 semtine, oradan 14 şehre ve yurt dışına yayılan bir dönerci işletme oyunu. Unity 6 ve C# ile geliştiriyorum, hedefim App Store ve ardından Google Play.
 
 ![Döner Zinciri oynanışından sahneler](doner-oynanis.gif)
 
