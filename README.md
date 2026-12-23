@@ -28,6 +28,6 @@ Tek dükkânla başlayıp 12 semte yayılan bir dönerci işletme oyunu. Unity 6
 | **Web** | HTML, CSS, JavaScript |
 | **Robotik** | Robotik kodlama, çizgi izleyen robot |
 | **Tasarım ve video** | Adobe Photoshop, After Effects |
-| **Yapay zekâ** | Yapay zekâ destekli geliştirme (vibe coding) |
+| **Yapay zekâ** | Yapay zekâ destekli geliştirme |
 
 Bu dillerin ve araçların hepsini öğrenmeye devam ediyorum.
