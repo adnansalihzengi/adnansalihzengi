@@ -27,6 +27,8 @@ Dürbünle canlı yakalama oyunu. 16 biyom, ahırda çevrimdışı kazanç, biyo
 
 *Creature-catching simulator with 16 biomes and offline earnings.*
 
+[Görseller ve oyunun özellikleri](https://github.com/adnansalihzengi/menzil-avcilari-tanitim)
+
 | Kapak | Oynanış |
 | --- | --- |
 | [![Menzil Avcıları oyun görseli](menzil-avcilari.png)](https://www.roblox.com/games/120164151732747) | ![Menzil Avcıları oynanış videosundan sahneler](roblox/menzil-oynanis.gif) |
@@ -58,6 +60,8 @@ Anime tarzında, özgün karakterli bir arena dövüş oyunu. Şu an 7 oynanabil
 
 *An anime-style arena fighting game with original characters. In development, not released yet.*
 
+[Yıkılabilir çevrenin kodu](https://github.com/adnansalihzengi/roblox-kod-ornekleri)
+
 | Şehir | Yeraltı pazarı |
 | --- | --- |
 | ![AnimeRift şehir haritası](anime-rift-sehir.jpg) | ![AnimeRift yeraltı pazarı](anime-rift-yeralti.jpg) |
@@ -67,7 +71,7 @@ Anime tarzında, özgün karakterli bir arena dövüş oyunu. Şu an 7 oynanabil
 | Alan | Araçlar |
 | --- | --- |
 | **Oyun** | Unity, Unreal Engine, Roblox Studio |
-| **Yazılım** | C#, Python, Windows Forms |
+| **Yazılım** | C#, Luau, Python, Windows Forms |
 | **Web** | HTML, CSS, JavaScript |
 | **Robotik** | Robotik kodlama, çizgi izleyen robot |
 | **Tasarım ve video** | Adobe Photoshop, After Effects |
