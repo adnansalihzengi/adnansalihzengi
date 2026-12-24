@@ -70,6 +70,14 @@ Anime tarzında, özgün karakterli bir arena dövüş oyunu. Şu an 7 oynanabil
 | --- | --- |
 | ![AnimeRift şehir haritası](anime-rift-sehir.jpg) | ![AnimeRift yeraltı pazarı](anime-rift-yeralti.jpg) |
 
+## Katkı verdiğim projeler
+
+### [RoDoctor](https://github.com/NixLeVrai/RoDoctor)
+
+Roblox oyunlarındaki sorunları bulan açık kaynaklı bir Studio eklentisi. Animasyon kimliği boş bırakılmış `Animation` nesnelerini yakalayan kontrolü ve testlerini yazdım, [projeye kabul edildi](https://github.com/NixLeVrai/RoDoctor/pull/5).
+
+*Added a check for empty animation IDs, with tests, to an open-source Roblox Studio plugin.*
+
 ## Neler kullanıyorum
 
 | Alan | Araçlar |
