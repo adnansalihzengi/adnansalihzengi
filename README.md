@@ -54,6 +54,8 @@ Takım hâlinde üssü zombi dalgalarına karşı savunma oyunu. Barikat, taret,
 
 [Görseller ve oyunun özellikleri](https://github.com/adnansalihzengi/last-outpost-tanitim)
 
+![Last Outpost oynanışından sahneler](roblox/outpost-oynanis.gif)
+
 | Kapak | Silah geliştirme | Üs |
 | --- | --- | --- |
 | [![Last Outpost oyun görseli](last-outpost.png)](https://www.roblox.com/games/124077673624385) | ![Last Outpost silah geliştirme ekranı](roblox/outpost-dukkan.jpg) | ![Last Outpost üssünün yukarıdan görünümü](roblox/outpost-us.jpg) |
@@ -64,7 +66,9 @@ Anime tarzında, özgün karakterli bir arena dövüş oyunu. Şu an 7 oynanabil
 
 *An anime-style arena fighting game with original characters. In development, not released yet.*
 
-[Yıkılabilir çevrenin kodu](https://github.com/adnansalihzengi/roblox-kod-ornekleri)
+[Görseller ve oyunun özellikleri](https://github.com/adnansalihzengi/anime-rift-tanitim) · [Yıkılabilir çevrenin kodu](https://github.com/adnansalihzengi/roblox-kod-ornekleri)
+
+![AnimeRift savaşçısı Homura'nın yetenekleri](roblox/rift-oynanis.gif)
 
 | Şehir | Yeraltı pazarı |
 | --- | --- |
